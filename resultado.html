@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seu Resultado 10X | Roda da Vida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+</head>
+
+<body>
+  <header class="page-header">
+    <div class="container">
+      <div>
+        <p class="eyebrow">Roda da Vida 10X</p>
+        <h1>Relatório de Avaliação</h1>
+      </div>
+      <div class="user-card">
+        <div>
+          <p>Nome</p>
+          <strong id="user-name">Carregando...</strong>
+        </div>
+        <div>
+          <p>Email</p>
+          <strong id="user-email">Carregando...</strong>
+        </div>
+        <div>
+          <p>Cidade</p>
+          <strong id="user-city">Carregando...</strong>
+        </div>
+        <div>
+          <p>Data</p>
+          <strong id="report-date">Carregando...</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="pdf-report">
+    <section class="page-title container">
+      <h2>Seu Resultado 10X</h2>
+      <p>Veja o panorama atual da sua vida e identifique seus pontos de alavancagem.</p>
+    </section>
+
+    <section class="container">
+      <div class="card">
+        <div class="section-heading">
+          <h3>Panorama Completo</h3>
+        </div>
+        <canvas id="lifewheel-chart"></canvas>
+      </div>
+    </section>
+
+    <section class="points-section container">
+      <article id="strong-area-card" class="analysis-card analysis-card--success">
+        <!-- Conteúdo injetado via JS -->
+      </article>
+      <article id="weak-area-card" class="analysis-card analysis-card--danger">
+        <!-- Conteúdo injetado via JS -->
+      </article>
+    </section>
+
+    <section id="feedback-cards-section" class="container">
+      <div class="section-heading">
+        <h2>Feedback dinâmico para cada área</h2>
+        <p>
+          Com base nas suas notas, explore dicas e reflexões para impulsionar
+          cada pilar da sua vida.
+        </p>
+      </div>
+      <div class="feedback-grid">
+        <!-- Cards de feedback serão injetados aqui pelo JavaScript -->
+      </div>
+    </section>
+
+    <section class="actions container">
+      <button class="btn btn--primary" id="btn-download-pdf">
+        Gerar Relatório em PDF
+      </button>
+      <a class="btn btn--secondary" id="btn-share-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+        Compartilhar no WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>Dúvidas? Chama no WhatsApp: 94 99299-3138</p>
+  </footer>
+
+  <!-- Spinner Overlay para Geração de PDF -->
+  <div id="pdf-spinner-overlay" class="spinner-overlay" style="display: none;">
+    <div class="spinner"></div>
+    <p>Gerando seu relatório...</p>
+  </div>
+
+  <!--
+    As bibliotecas e scripts são mantidos para garantir a compatibilidade
+    com a lógica existente em 'resultado.js'.
+    -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/areas.js"></script>
+  <script src="assets/js/resultado.js"></script>
+</body>
+
+</html>
